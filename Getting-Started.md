@@ -9,6 +9,20 @@ This is a getting started wiki for git interaction with in the PGHLittleHack org
 
 
 
+# Clone
+
+git clone git@github.com:PGHLittleHack/GitStuff.git
+
+Git clone process
+
+When you try to clone repos, make ssh link when attempting to clone 
+the difference is going to be https:// versus git@github
+
+
+cd 
+
+
+
 
 
 
